@@ -11,7 +11,7 @@ hoan toan bang ban phim, dua tren anh man hinh.
 - `knowledge/`   bang tri thuc viet tay (mob, petal)
 - `models/`      checkpoint, ONNX, ban luong tu hoa
 - `src/`         ma nguon (capture, vision, policy, control, utils)
-- `docs/permission/` bang chung xin phep tu M28
+- `docs/permission/` 
 
 ## Cai dat
     python -m venv .venv
