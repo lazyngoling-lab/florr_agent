@@ -1,0 +1,12 @@
+# Thu thap du lieu
+mss>=9.0
+numpy>=1.24
+opencv-python>=4.8
+pynput>=1.7
+pyyaml>=6.0
+pillow>=10.0
+
+# Giai doan sau (bo comment khi can)
+# onnxruntime>=1.17
+# torch
+# ultralytics

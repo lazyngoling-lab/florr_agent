@@ -1,0 +1,37 @@
+Phien: session_20261214_070322
+  zone: Garden
+  loadout: yucca-basil
+  note: thu nghiem
+  game_version: unknown
+  effective_fps: 9.99
+  dropped_frames: 0
+  ended_reason: kill_switch
+
+Khung: 1390  | thoi luong: 138.8s  | khung khong bam phim: 370 (27%)
+
+So khung theo tung phim:
+       w:   553 (39.8%)
+       a:   320 (23.0%)
+       d:   268 (19.3%)
+       s:    62 ( 4.5%)
+
+To hop pho bien:
+           w: 376
+           a: 227
+           d: 178
+         d+w: 90
+         a+w: 87
+           s: 56
+         a+s: 6
+
+Doan khong bam phim dai nhat: 68 khung (~6.8s)
+
+Phim da cau hinh nhung KHONG xuat hien trong phien nay:
+  0 1 2 3 4 5 6 7 8 9 c down e left q r right shift space up x z
+  -> thieu du lieu cho: tan cong/phong thu (space, shift)
+  -> thieu du lieu cho: doi petal (1-0)
+  -> thieu du lieu cho: ky nang (z, x, c)
+
+Tat ca file anh deu co mat.
+
+Mo cua so xem lai... (nhan q de thoat)

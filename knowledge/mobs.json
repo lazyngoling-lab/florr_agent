@@ -1,0 +1,7 @@
+{
+  "_ghi_chu": "Bang tri thuc viet tay. Dien dan theo kinh nghiem va wiki (ghi nguon).",
+  "cactus": {"muc_nguy_hiem": 1, "kieu_tan_cong": "gai, gay sat thuong khi cham", "khoang_cach_an_toan": "tranh cham truc tiep"},
+  "beetle": {"muc_nguy_hiem": 2, "kieu_tan_cong": "", "khoang_cach_an_toan": ""},
+  "scorpion": {"muc_nguy_hiem": 3, "kieu_tan_cong": "", "khoang_cach_an_toan": ""},
+  "soldier_fire_ant": {"muc_nguy_hiem": 2, "kieu_tan_cong": "", "khoang_cach_an_toan": ""}
+}

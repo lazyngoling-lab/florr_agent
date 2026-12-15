@@ -1,0 +1,4 @@
+Thank you for asking directly me about that problem. and about that, lemme answer one by one.
+For using this script as your final data/project and apply to university, i allow this as long as this only for your school project only, you could upload this to any flatform to save if it are in private mode.
+About the AFK thing, i guess i could change the setting to decrease the number of time to wait between 2 afk check to pop up. For the ball drag thing, it appear for 60s until u solved it, same as flappy bird.
+And for your last question, ii think you could try to use other device or just rent some random cloud server to train, as your specs are just... f up, compare to a normal player, since i saw your recorded video are not even reach 20 fps when turn off 'hide other petal', Sweet lazy.

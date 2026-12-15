@@ -1,0 +1,59 @@
+# Cau hinh thu thap du lieu - chinh lai cho dung may cua ban
+project:
+  game_version: "unknown"     # ghi lai moi lan thu du lieu
+  server: "sandbox"
+
+capture:
+  monitor: 1                  # man hinh chinh
+  region: null                # null = toan man hinh; hoac [left, top, width, height]
+  fps: 10                     # so khung ghi moi giay
+  resize: [640, 360]          # kich thuoc anh luu (rong, cao)
+  jpeg_quality: 85
+  detail_every_s: 1           # 0 = tat; chup anh goc toan man hinh moi N giay
+
+crops:
+  # Toa do [left, top, width, height] tren man hinh goc 1366x768
+  # Uoc luong ban dau - can chay --preview-crops de kiem tra va tinh chinh
+  minimap: [1240, 0, 126, 104]
+  hotbar: [395, 650, 580, 118]
+  player_hud: [10, 50, 220, 62]
+
+keys:
+  # cac phim se duoc ghi lai (di chuyen, tan cong/phong thu, doi petal, ky nang)
+  record:
+    - w
+    - a
+    - s
+    - d
+    - up
+    - down
+    - left
+    - right
+    - space
+    - shift
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+    - "5"
+    - "6"
+    - "7"
+    - "8"
+    - "9"
+    - "0"
+    - z
+    - x
+    - c
+    - r
+    - q
+    - e
+
+safety:
+  kill_switch: f10           # nhan de dung ghi / dung agent ngay lap tuc
+  pause_toggle: f9            # tam dung / tiep tuc
+  mark_key: f8                # danh dau su kien (AFK check, tinh huong la)
+  afk_solver: false           # mac dinh tat theo nguyen tac du an
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed

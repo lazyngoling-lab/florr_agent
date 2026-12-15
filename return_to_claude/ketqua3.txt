@@ -1,0 +1,141 @@
+Microsoft Windows [Version 10.0.19045.6466]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Admin>cd C:\florr_agent
+
+C:\florr_agent>.venv\Scripts\activate
+
+(.venv) C:\florr_agent>python src\capture\record_session.py --zone Garden --loadout "yucca-basil" --note "thu nghiem"
+Thu muc goc: C:\florr_agent
+Dung luong trong: 159.6 GB
+Phien: session_20261215_024210
+Dung F10 de dung han, F9 de tam dung/tiep tuc. Bat dau sau 5 giay...
+  5...
+  4...
+  3...
+  2...
+  1...
+DANG GHI. Chuyen sang cua so game.
+[10s] khung=101 fps~10.1 hang_doi=1 roi=0
+[20s] khung=201 fps~10.0 hang_doi=1 roi=0
+[30s] khung=302 fps~10.0 hang_doi=1 roi=0
+[40s] khung=402 fps~10.0 hang_doi=1 roi=0
+[50s] khung=503 fps~10.0 hang_doi=1 roi=0
+[60s] khung=604 fps~10.0 hang_doi=1 roi=0
+[70s] khung=704 fps~10.0 hang_doi=1 roi=0
+[80s] khung=804 fps~10.0 hang_doi=1 roi=0
+[90s] khung=905 fps~10.0 hang_doi=1 roi=0
+[100s] khung=1005 fps~10.0 hang_doi=1 roi=0
+[110s] khung=1106 fps~10.0 hang_doi=1 roi=0
+Xong. 1122 khung, 112.4s, fps thuc te 9.98, roi 0.
+Luu tai: C:\florr_agent\data\raw\session_20261215_024210
+
+(.venv) C:\florr_agent>type data\raw\session_20261214_070322\meta.json
+{
+  "session": "session_20261214_070322",
+  "started_at": "2026-12-14T07:03:22",
+  "game_version": "unknown",
+  "server": "sandbox",
+  "zone": "Garden",
+  "loadout": "yucca-basil",
+  "note": "thu nghiem",
+  "fps_target": 10.0,
+  "saved_size": [
+    640,
+    360
+  ],
+  "jpeg_quality": 85,
+  "record_keys": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "a",
+    "c",
+    "d",
+    "down",
+    "e",
+    "left",
+    "q",
+    "r",
+    "right",
+    "s",
+    "shift",
+    "space",
+    "up",
+    "w",
+    "x",
+    "z"
+  ],
+  "kill_switch": "f10",
+  "pause_toggle": "f9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "monitor_size": [
+    1366,
+    768
+  ],
+  "frames": 1390,
+  "duration_s": 139.2,
+  "effective_fps": 9.99,
+  "dropped_frames": 0,
+  "late_frames": 0,
+  "ended_reason": "kill_switch"
+}
+(.venv) C:\florr_agent>python tools\review_session.py latest --summary
+Phien: session_20261215_024210
+  zone: Garden
+  loadout: yucca-basil
+  note: thu nghiem
+  game_version: unknown
+  effective_fps: 9.98
+  dropped_frames: 0
+  ended_reason: kill_switch
+
+Khung: 1122  | thoi luong: 112.0s  | khung khong bam phim: 450 (40%)
+
+So khung theo tung phim:
+       d:   211 (18.8%)
+       a:   196 (17.5%)
+   space:   193 (17.2%)
+       s:   179 (16.0%)
+       w:   162 (14.4%)
+   shift:   115 (10.2%)
+       e:    23 ( 2.0%)
+       q:    21 ( 1.9%)
+       5:     5 ( 0.4%)
+       z:     4 ( 0.4%)
+       1:     3 ( 0.3%)
+       2:     2 ( 0.2%)
+       3:     2 ( 0.2%)
+       4:     2 ( 0.2%)
+       6:     2 ( 0.2%)
+       7:     2 ( 0.2%)
+       8:     2 ( 0.2%)
+       9:     2 ( 0.2%)
+       x:     2 ( 0.2%)
+       0:     1 ( 0.1%)
+       r:     1 ( 0.1%)
+       c:     1 ( 0.1%)
+
+To hop pho bien:
+           d: 112
+           w: 61
+         a+w: 59
+   a+s+space: 39
+     s+space: 35
+     s+shift: 33
+       space: 32
+     a+shift: 30
+
+Doan khong bam phim dai nhat: 44 khung (~4.4s)
+
+Phim da cau hinh nhung KHONG xuat hien trong phien nay:
+  down left right up
+
+Tat ca file anh deu co mat.

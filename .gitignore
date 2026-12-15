@@ -1,0 +1,17 @@
+# du lieu lon va rieng tu
+data/raw/
+data/processed/
+models/checkpoints/
+models/onnx/
+models/quantized/
+logs/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# he thong
+Thumbs.db
+.DS_Store
